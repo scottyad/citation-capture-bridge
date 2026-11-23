@@ -1,0 +1,10 @@
+{
+  "id": "citation-capture-bridge",
+  "name": "Citation Capture Bridge",
+  "version": "1.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Save citations from your browser into Obsidian as literature notes, with duplicate detection.",
+  "author": "scottyad",
+  "authorUrl": "https://github.com/scottyad/citation-capture-bridge",
+  "isDesktopOnly": true
+}

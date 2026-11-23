@@ -1,0 +1,12 @@
+# build output
+main.js
+*.js.map
+
+# dependencies
+node_modules/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.log
