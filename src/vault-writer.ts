@@ -113,7 +113,13 @@ export class VaultWriter {
     }
 
     if (data.selectedText) {
-      lines.push('## Highlights & Notes', `> ${data.selectedText.replace(/\n/g, '\n> ')}`, '');
+      lines.push('## Highlights & Notes', `> ${data.selectedText.replace(/\n/g, '\n> ')}`);
+      if (data.note) {
+        lines.push(`Why I saved this: ${data.note}`);
+      }
+      lines.push('');
+    } else if (data.note) {
+      lines.push(`Why I saved this: ${data.note}`, '');
     }
 
     lines.push(

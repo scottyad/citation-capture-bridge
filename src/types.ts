@@ -25,6 +25,7 @@ export interface CitationData {
   abstract?: string;
   bibtex?: string;
   selectedText?: string;
+  note?: string;
   citekey: string;
   capturedAt: string;
   tags?: string[];
